@@ -1,0 +1,1 @@
+Place your two video files in this folder and name them video-01.mp4 and video-02.mp4. The portfolio HTML already includes video players for these exact paths.
