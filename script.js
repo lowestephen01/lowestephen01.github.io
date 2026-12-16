@@ -1,7 +1,7 @@
 const projects = [
-  { title: "Digital Daydream", type: "Surreal composition / Photo manipulation", category: "IMAGE MAKING", image: "assets/surreal-city.jpg", alt: "Surreal black and white city composite" },
-  { title: "Hi Power", type: "Typography / Graphic design study", category: "DESIGN", image: "assets/kendrick-typography.jpg", alt: "Hi Power typography and illustration composition" },
-  { title: "Court Study", type: "3D modeling / Lighting & rendering", category: "3D", image: "assets/basketball-3d.png", alt: "3D basketball hoop scene" }
+  { title: "Plant Bathing", type: "Surreal composition / Photo manipulation", category: "IMAGE MAKING", image: "creative-portfolio/assets/surreal-city.jpg", alt: "Surreal black and white city composite" },
+  { title: "HiiiPower", type: "Typography / Graphic design study", category: "DESIGN", image: "creative-portfolio/assets/kendrick-typography.jpg", alt: "HiiiPower typography and illustration composition" },
+  { title: "Room to Ball", type: "3D modeling / Lighting & rendering", category: "3D", image: "creative-portfolio/assets/basketball-3d.png", alt: "3D basketball hoop scene" }
 ];
 
 const cards = [...document.querySelectorAll(".project-card")];
